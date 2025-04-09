@@ -1,1 +1,1 @@
-Welcome to the TMES-pick-up-notification wiki!
+此為「大明國小課托學生呼叫系統」的說明文檔。
