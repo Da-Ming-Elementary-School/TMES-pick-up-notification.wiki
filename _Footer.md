@@ -1,1 +1,1 @@
-© Allen Wei 2025.
+© 2025 Allen Wei.
